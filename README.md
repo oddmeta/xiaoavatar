@@ -6,6 +6,26 @@
 
 XiaoAvatar 是一个集 **数字人实时互动、数字人直播、PPT 讲解** 于一体的项目：基于 Django 提供 Web 管理台，基于 aiohttp 媒体引擎完成数字人渲染、TTS 驱动、虚拟摄像头 / WebRTC 输出。
 
+<div align="center">
+
+<p>
+  <a href="https://github.com/oddmeta/xiaoavatar" target="_blank">⭐ GitHub</a> ·
+  <a href="https://www.oddmeta.net" target="_blank">🏠 官方网站</a> ·
+  <a href="https://oddmeta.net/docs/xiaoavatar/README.html" target="_blank">📖 文档中心</a>
+</p>
+
+<p>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.12+-blue.svg" alt="Python 3.12+"></a>
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="https://github.com/oddmeta/xiaoavatar"><img src="https://img.shields.io/github/stars/oddmeta/xiaoavatar?style=flat-square&color=orange" alt="GitHub Stars"></a>
+</p>
+
+<p>
+  <a href="https://oddmeta.net/docs/xiaoavatar/README.en.html">English</a> <a href="https://oddmeta.net/docs/xiaoavatar/README.chs.html">中文</a>
+</p>
+
+</div>
+
 ---
 
 ## 目录
